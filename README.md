@@ -1,5 +1,7 @@
 # Three.js Textures & Materials Studio
 
+**Live demo:** https://ziadtaham.github.io/threejs-textures-materials-studio/
+
 A browser-based **Three.js material study** built with Vite. The scene compares PBR-style texture sets across a group of sphere meshes and exposes material parameters through Tweakpane controls.
 
 > This repository is a graphics-learning prototype. It does not claim to be a full material-authoring tool or a production asset pipeline.
