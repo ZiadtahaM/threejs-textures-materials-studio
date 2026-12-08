@@ -17,31 +17,31 @@ const uv2Geometry = new THREE.BufferAttribute(geometry.attributes.uv.array, 2)
 geometry.setAttribute('uv2', uv2Geometry)
 
 // load the grass textures
-const grassAlbedo = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_albedo.png')
+const grassAlbedo = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_albedo.png')
 grassAlbedo.colorSpace = THREE.SRGBColorSpace
-const grassAo = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_ao.png')
-const grassHeight = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_height.png')
-const grassMetallic = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_metallic.png')
-const grassNormal = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_normal-ogl.png')
-const grassRoughness = textureLoader.load('/textures/whispy-grass-meadow-bl/wispy-grass-meadow_roughness.png')
+const grassAo = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_ao.png')
+const grassHeight = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_height.png')
+const grassMetallic = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_metallic.png')
+const grassNormal = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_normal-ogl.png')
+const grassRoughness = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_roughness.png')
 
 // load the boulder textures
-const boulderAlbedo = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_albedo.png')
+const boulderAlbedo = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_albedo.png')
 boulderAlbedo.colorSpace = THREE.SRGBColorSpace
-const boulderAo = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_ao.png')
-const boulderHeight = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_height.png')
-const boulderMetallic = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_metallic.png')
-const boulderNormal = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_normal-ogl.png')
-const boulderRoughness = textureLoader.load('/textures/badlands-boulders-bl/badlands-boulders_roughness.png')
+const boulderAo = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_ao.png')
+const boulderHeight = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_height.png')
+const boulderMetallic = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_metallic.png')
+const boulderNormal = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_normal-ogl.png')
+const boulderRoughness = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_roughness.png')
 
 // load the space cruiser textures
-const spaceCruiserAlbedo = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_albedo.png')
+const spaceCruiserAlbedo = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_albedo.png')
 spaceCruiserAlbedo.colorSpace = THREE.SRGBColorSpace
-const spaceCruiserAo = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_ao.png')
-const spaceCruiserHeight = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_height.png')
-const spaceCruiserMetallic = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_metallic.png')
-const spaceCruiserNormal = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_normal-ogl.png')
-const spaceCruiserRoughness = textureLoader.load('/textures/space-cruiser-panels2-bl/space-cruiser-panels2_roughness.png')
+const spaceCruiserAo = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_ao.png')
+const spaceCruiserHeight = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_height.png')
+const spaceCruiserMetallic = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_metallic.png')
+const spaceCruiserNormal = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_normal-ogl.png')
+const spaceCruiserRoughness = textureLoader.load('textures/space-cruiser-panels2-bl/space-cruiser-panels2_roughness.png')
 
 // grass material
 const grassPane = pane.addFolder({
