@@ -20,7 +20,6 @@ geometry.setAttribute('uv2', uv2Geometry)
 const grassAlbedo = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_albedo.png')
 grassAlbedo.colorSpace = THREE.SRGBColorSpace
 const grassAo = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_ao.png')
-const grassHeight = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_height.png')
 const grassMetallic = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_metallic.png')
 const grassNormal = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_normal-ogl.png')
 const grassRoughness = textureLoader.load('textures/whispy-grass-meadow-bl/wispy-grass-meadow_roughness.png')
@@ -29,7 +28,6 @@ const grassRoughness = textureLoader.load('textures/whispy-grass-meadow-bl/wispy
 const boulderAlbedo = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_albedo.png')
 boulderAlbedo.colorSpace = THREE.SRGBColorSpace
 const boulderAo = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_ao.png')
-const boulderHeight = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_height.png')
 const boulderMetallic = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_metallic.png')
 const boulderNormal = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_normal-ogl.png')
 const boulderRoughness = textureLoader.load('textures/badlands-boulders-bl/badlands-boulders_roughness.png')
@@ -54,13 +52,10 @@ grassMaterial.map = grassAlbedo
 grassMaterial.roughnessMap = grassRoughness
 grassMaterial.metalnessMap = grassMetallic
 grassMaterial.normalMap = grassNormal
-grassMaterial.displacementMap = grassHeight
-grassMaterial.displacementScale = 0.1
 grassMaterial.aoMap = grassAo
 
 grassPane.addBinding(grassMaterial, 'metalness', { min: 0, max: 1, step: 0.01 })
 grassPane.addBinding(grassMaterial, 'roughness', { min: 0, max: 1, step: 0.01 })
-grassPane.addBinding(grassMaterial, 'displacementScale', { min: 0, max: 1, step: 0.01 })
 grassPane.addBinding(grassMaterial, 'aoMapIntensity', { min: 0, max: 1, step: 0.01 })
 
 // boulder material
@@ -74,13 +69,10 @@ boulderMaterial.map = boulderAlbedo
 boulderMaterial.roughnessMap = boulderRoughness
 boulderMaterial.metalnessMap = boulderMetallic
 boulderMaterial.normalMap = boulderNormal
-boulderMaterial.displacementMap = boulderHeight
-boulderMaterial.displacementScale = 0.1
 boulderMaterial.aoMap = boulderAo
 
 boulderPane.addBinding(boulderMaterial, 'metalness', { min: 0, max: 1, step: 0.01 })
 boulderPane.addBinding(boulderMaterial, 'roughness', { min: 0, max: 1, step: 0.01 })
-boulderPane.addBinding(boulderMaterial, 'displacementScale', { min: 0, max: 1, step: 0.01 })
 boulderPane.addBinding(boulderMaterial, 'aoMapIntensity', { min: 0, max: 1, step: 0.01 })
 
 // space cruiser material
